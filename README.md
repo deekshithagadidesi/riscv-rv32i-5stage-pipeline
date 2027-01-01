@@ -165,7 +165,3 @@ Or run all nine at once: `bash /mnt/c/riscv/regress.sh`.
 - [ ] Small quantized neural network running on the core, with measured speedup from the accelerator
 - [ ] Branch prediction
 - [ ] `riscv-arch-test` compliance run
-
-## Screenshots
-
-Add your screenshots to `docs/images/` and link them here: Spike matches, testbench PASS output, Vivado timing and utilization.
